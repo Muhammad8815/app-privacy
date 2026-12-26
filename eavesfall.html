@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eavesfall: privacy</title>
+<style>body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;max-width:720px;margin:0 auto;padding:40px 20px 64px;color:#1c2422;background:#fff}h1{font-size:30px;line-height:1.25}h2{font-size:21px;margin-top:36px}a{color:#13695a}code{background:#eef2f1;padding:1px 5px;border-radius:4px;font-size:15px;overflow-wrap:anywhere}.t{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid #d5dcda}li{margin:6px 0}@media(prefers-color-scheme:dark){body{background:#141a19;color:#e6ecea}a{color:#84cfbb}code{background:#232c2a}th,td{border-color:#35403d}}</style>
+</head>
+<body>
+<main>
+<h1>Eavesfall: privacy</h1>
+<p>Last changed: 26 December 2026</p>
+<p>Eavesfall lets weather fall over your Windows desktop. In short: it collects nothing and sends nothing.</p>
+<h2>What it looks at</h2>
+<ul>
+<li>To let rain and snow land on your windows, Eavesfall asks Windows where windows are, which one is in front, and what kind they are. It does not read their titles or what is in them. It does not store any of this.</li>
+<li>It asks Windows whether a full-screen program is running, whether the PC is locked, and whether it runs on battery, so it can rest.</li>
+<li>It takes no pictures of your screen. It does not use your location, camera or microphone.</li>
+</ul>
+<h2>What is stored, and where</h2>
+<p>Everything stays on your PC, in the folder <code>%LocalAppData%\Eavesfall</code>. The version from the Microsoft Store may keep it in the app's own private folder under <code>%LocalAppData%\Packages</code>.</p>
+<div class="t"><table>
+<tr><th>File</th><th>What is in it</th></tr>
+<tr><td><code>settings.json</code></td><td>Your choices: weather, strength, wind, colours, place of the round button. If you ever typed a city, its name too</td></tr>
+<tr><td><code>problems.txt</code></td><td>Technical notes when something went wrong. It can contain folder names of your PC. At most about 200 KB</td></tr>
+<tr><td><code>freezes.txt</code></td><td>When Eavesfall itself did not answer for 2 seconds: the time and what it was doing. Nothing about other programs. At most 50 KB</td></tr>
+<tr><td><code>shaders.bin</code></td><td>Prepared drawing code, to start faster. Nothing about you</td></tr>
+</table></div>
+<p>There can also be safety copies of the settings (names ending in <code>.new</code> or <code>.broken</code>).</p>
+<h2>What is sent</h2>
+<ul>
+<li>Nothing. Eavesfall has no account, no adverts and no tracking, and makes no internet connections of its own.</li>
+<li><strong>Microsoft Store version:</strong> Windows and the Microsoft Store handle the download, the trial, the purchase and updates. Eavesfall asks Windows whether this copy is bought or in its trial. Microsoft's <a href="https://privacy.microsoft.com/privacystatement">privacy statement</a> covers that. We never see your payment details.</li>
+</ul>
+<h2>How to delete it</h2>
+<ul>
+<li><strong>Store version:</strong> uninstall Eavesfall in Windows Settings &gt; Apps. If a folder <code>%LocalAppData%\Eavesfall</code> is still there, delete it.</li>
+<li><strong>Setup version:</strong> uninstall in Windows Settings &gt; Apps and choose to delete the settings too, or delete the folder <code>%LocalAppData%\Eavesfall</code> yourself.</li>
+</ul>
+<h2>Contact</h2>
+<p><a href="mailto:muhammad8815786@gmail.com">muhammad8815786@gmail.com</a></p>
+</main>
+</body>
+</html>
